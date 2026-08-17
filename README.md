@@ -9,9 +9,9 @@
 SignToText is a real-time translation system designed to bridge the communication gap between the deaf/hard-of-hearing community and the general public.By utilizing computer vision to track hand movements via a standard webcam, the system eliminates the need for expensive wearable sensors. It employs machine learning to intelligently classify complex hand landmarks into accurate text characters, ensuring a fluid and inclusive communication experience through optimized, low-latency performance.
 
 ## 👥 Team Members 
-* **Enagandhula Ashish Mythreya** (-2211CS010159) 
+* **Gali Bhanu Sivani** (-2211CS010172)
+* **Enagandhula Ashish Mythreya** (-2211CS010159)  
 * **Devarapalli Nandhitha** (-2211CS010149) 
-* **Gali Bhanu Sivani** (-2211CS010172) 
 * **Chigurupati Sai Sukumar** (-2211CS010096) 
 
 **Under the Esteemed Guidance of:** Mrs. V. Preethi Reddy 
